@@ -1,0 +1,18 @@
+# Build-Ausgaben von STM32CubeIDE
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.map
+*.list
+*.su
+*.cyclo
+
+# Persönliche IDE-Einstellungen
+.settings/language.settings.xml
+*.launch
+
+# OS
+Thumbs.db
+.DS_Store
